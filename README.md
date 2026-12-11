@@ -1,3 +1,4 @@
+# test-2
 # KINETIC — Modern Tech, Apparel & Lifestyle Objects
 
 A responsive single-page storefront built with HTML5, Tailwind CSS (via CDN), Google Fonts (`Inter`), and vanilla JavaScript. Designed around a high-contrast `obsidian` (`#0A0A0C`) and `zinc` editorial aesthetic with interactive product filtering, quick-view modals, and a slide-out shopping bag.
